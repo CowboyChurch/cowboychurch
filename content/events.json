@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "featured": false,
+      "title": "Ladies Night - Soup & Sweet Fellowship",
+      "date": "2026-12-11",
+      "time": "6:00 p.m.",
+      "location": "Cowboy Church Dining Room",
+      "recurring": "One-time Event",
+      "description": "Come and sample different soups, toppings and breads while enjoying time relaxing with friends in Christ.  And be ready for a few holiday surprises!\nSign up by calling the church office at 763-434-5596",
+      "image": "/assets/uploads/e587456e-3d7c-42ff-9fda-0d34d742b4e9.png"
+    },
+    {
+      "featured": true,
+      "title": "Women's Thursday Morning Bible Study",
+      "date": "2026-12-10",
+      "time": "9:00 a.m. Fellowship, 9:30-10:30 a.m. Bible Study",
+      "location": "Cowboy Church Dining Room",
+      "recurring": "Weekly",
+      "image": "/assets/uploads/thursday-am-bible-study.png",
+      "description": "Join us at 9 a.m. for coffee, treats and chatting!\nThen study His Word together from 9:30-10:30 a.m.\nCurrently studying the Book of Acts, Led by Nonie Tanner.\nInvite a friend!"
+    },
+    {
       "featured": true,
       "title": "Christmas Eve Candle Light Service at The Cowboy Church",
       "date": "2026-12-24",
@@ -33,7 +53,7 @@
     },
     {
       "featured": true,
-      "title": "Sunday Message: Christmas Gifts - What to Get Someone Who Has Everything",
+      "title": "Sunday Message: Christmas Revealed - Discovering The Messiah",
       "date": "2026-12-06",
       "time": "10 am",
       "location": "The Cowboy Church",
@@ -47,13 +67,13 @@
       "recurring": "Weekly",
       "location": "Prayer Room",
       "time": "6:30 p.m.",
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "image": "/assets/uploads/18eef847-dc88-4bd2-aa78-7b424c36893e.png"
     },
     {
       "featured": true,
       "title": "Youth Night ",
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "time": "6:30 p.m.",
       "location": "The Cowboy Church Youth Room",
       "recurring": "Weekly",
@@ -90,7 +110,7 @@
     },
     {
       "title": "Beginner Line Dancing ",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "time": "6:30 PM",
       "location": "Cowboy Church",
       "description": "A fun, welcoming weekly gathering for beginners and friends.\n\n",
@@ -99,8 +119,8 @@
       "image": "/assets/uploads/beginners-line-dancing.png"
     },
     {
-      "title": "The Gathering – Wednesday Night Bible Study",
-      "date": "2026-12-02",
+      "title": "The Gathering – Wednesday Night Bible Study (Not Meeting December 9th)",
+      "date": "2026-12-16",
       "time": "6:30 PM",
       "location": "Cowboy Church",
       "description": "Open to all ages as we dig deep into the Bible and talk about how it applies to real life. Coffee, treats, fellowship, and childcare for Kindergarten through 5th Grade.",
