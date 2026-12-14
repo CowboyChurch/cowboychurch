@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "featured": false,
-      "title": "Ladies Night - Soup & Sweet Fellowship",
-      "date": "2026-12-11",
-      "time": "6:00 p.m.",
-      "location": "Cowboy Church Dining Room",
-      "recurring": "One-time Event",
-      "description": "Come and sample different soups, toppings and breads while enjoying time relaxing with friends in Christ.  And be ready for a few holiday surprises!\nSign up by calling the church office at 763-434-5596",
-      "image": "/assets/uploads/e587456e-3d7c-42ff-9fda-0d34d742b4e9.png"
-    },
-    {
       "featured": true,
       "title": "Women's Thursday Morning Bible Study",
       "date": "2026-12-17",
@@ -53,12 +43,12 @@
     },
     {
       "featured": true,
-      "title": "Sunday Message: When The King is Born in a Manger and Not in a Palace",
-      "date": "2026-12-13",
+      "title": "Sunday Message: Christmas Was Never a Surprise",
+      "date": "2026-12-20",
       "time": "10 am",
       "location": "The Cowboy Church",
-      "description": "🎄 FAMILY CHRISTMAS SERVICE 🎄\nSunday, December 13th | 10:00 a.m.\n\nJoin us for a special Christmas message as Pastor Jeremiah and the kids of Cowboy Church share:\n\n“When the King Is Born in a Manger, Not a Palace”\n\nWho is our King?\n\nThe presents will eventually be opened.\nThe Christmas tree will eventually come down.\nThe lights will eventually be packed away.\n\nBut Jesus remains.\n\nHe is the reason we celebrate. He is the heart of Christmas. And He is the King who came to save us!\n\n❤️ Invite your family, friends, and neighbors to celebrate Christmas with us!\n\nAnd the celebration doesn't end with the service! Join us afterward for a Birthday Party for Jesus, complete with birthday cake and beverages!\n\nCome celebrate the birth of our King with us! We'd love to see you there!\n\n#TheTrueMeaningOfChristmas #JesusIsTheReason #FamilyChristmasService #BirthdayPartyForJesus #CowboyChurch\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
-      "image": "/assets/uploads/53d0081c-7d40-45f9-a8d9-22597fa9546d.png"
+      "description": "CHRISTMAS AT COWBOY CHURCH\nCome As You Are. You Belong Here!\nWhether you wear a cowboy hat, ball cap, or no hat at all — you're welcome here!\nSUNDAY, DECEMBER 20 • 10 AM\nChristmas Was Never a Surprise\nTHURSDAY, DECEMBER 24 • 5 PM\nNot Such a Silent Night\nChristmas Eve Candlelight Service\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "image": "/assets/uploads/christmas-20-and-24.png"
     },
     {
       "featured": true,
@@ -83,7 +73,7 @@
     {
       "featured": true,
       "title": "Roundup Recovery ",
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "time": "4 p.m. ",
       "location": "The Cowboy Church - Multipurpose Room",
       "recurring": "Weekly",
@@ -92,12 +82,12 @@
     },
     {
       "featured": true,
-      "title": "Women's Ministry Breakfast (Not Meeting in December, See you January 9th)",
+      "title": "Women's Ministry Breakfast ",
       "date": "2027-01-09",
       "time": "9-11 a.m.",
       "location": "The Cowboy Church",
       "recurring": "Monthly",
-      "description": "Cowboy Church Women’s ministry is a place where women can connect, build rich friendships and experience God in a life transforming way!\nBring food to share - but not required! Join us!\n\nNot Meeting in December\nJanuary 9th - Making Blankets together to give as gifts to those who need an extra hug!\nFebruary 13th - Swap! Begin gathering new or like new items that you want to part with and swap them out for something new to you! More info coming soon!"
+      "description": "Cowboy Church Women’s ministry is a place where women can connect, build rich friendships and experience God in a life transforming way!\nBring food to share - but not required! Join us!\n\nJanuary 9th - Making Blankets together to give as gifts to those who need an extra hug!\nFebruary 13th - Swap! Begin gathering new or like new items that you want to part with and swap them out for something new to you! More info coming soon!"
     },
     {
       "featured": true,
