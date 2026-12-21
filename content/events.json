@@ -3,7 +3,7 @@
     {
       "featured": true,
       "title": "Women's Thursday Morning Bible Study",
-      "date": "2026-12-17",
+      "date": "2027-01-07",
       "time": "9:00 a.m. Fellowship, 9:30-10:30 a.m. Bible Study",
       "location": "Cowboy Church Dining Room",
       "recurring": "Weekly",
@@ -16,8 +16,8 @@
       "date": "2026-12-24",
       "time": "5 p.m.",
       "location": "The Cowboy Church 17525 Highway 65 NE., Ham Lake, MN  55304",
-      "description": "Celebrate the wonder of Christmas with us at The Cowboy Church! Join us for a beautiful, peaceful candlelight service as we pause from the busyness of the season to remember the greatest gift of all — Jesus Christ, our Savior.\n\nBring your family, invite a friend, and share in a special evening of worship, reflection, and Christmas joy. We would love to celebrate the birth of our Savior with you!",
-      "image": "/assets/uploads/3d87a0f5-ca7e-4612-b4a5-1e6e2379ee01.png"
+      "description": "NOT JUST A SILENT NIGHT\nChristmas Eve Candlelight Service\nDuring the busyness of the Christmas season, take time to celebrate the greatest gift the world has ever received. Join us at Cowboy Church this Christmas Eve for a memorable evening featuring remarkable stories, beloved Christmas carols, a beautiful candlelight experience and an inspiring message of hope. Whether you're exploring faith, looking for encouragement or simply wanting to share a meaningful Christmas experience with your family, we'd love to celebrate with you!\nYou belong here. Bring your family and friends!\nThursday, December 24, at 5 PM\nCowboy Church — Hwy 65 & Crosstown Blvd., Ham Lake\n",
+      "image": "/assets/uploads/image-christmas-eve.jpg"
     },
     {
       "recurring_details": "Every Tuesday Evening at 5:00 p.m.",
@@ -34,7 +34,7 @@
       "recurring_details": "Every Third Sunday of the Month",
       "time": "11:45 a.m. - 1:45 p.m.",
       "featured": true,
-      "date": "2026-12-20",
+      "date": "2027-01-17",
       "location": "Multi-Purpose Room",
       "title": "Jam Session",
       "image": "/assets/uploads/screenshot-2026-09-09-092308.jpg",
@@ -43,12 +43,12 @@
     },
     {
       "featured": true,
-      "title": "Sunday Message: Christmas Was Never a Surprise",
-      "date": "2026-12-20",
+      "title": "Sunday Message: Unstoppable Church",
+      "date": "2026-12-27",
       "time": "10 am",
       "location": "The Cowboy Church",
-      "description": "CHRISTMAS WAS NEVER A SURPRISE!\nWhat do an unexpected performance of a beloved Christmas hymn, a world-renowned musician, and two prophets who lived 700 years before Jesus was born have in common? Join us this Sunday as Pastor Rick connects these fascinating stories and helps us discover what they mean for our lives today. You might laugh, you may be surprised, and perhaps you'll see Christmas from an entirely different perspective.\nYou belong here. Bring a friend!\nIsaiah 7:14, Isaiah 9:6–7, Matthew 1:20–23, and Micah 5:2.\nSunday, December 20, at 10 AM\nCowboy Church — Hwy 65 & Crosstown Blvd., Ham Lake\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
-      "image": "/assets/uploads/image-christmas-never-a-surprise.jpg"
+      "description": "UNSTOPPABLE CHURCH\nAn incredible endurance athlete, a car with some embarrassing problems, a chaotic race finish, and an extraordinary glimpse into heaven. How could these possibly be connected? Join Pastor Rick for an inspiring message exploring one of Jesus' greatest promises. Let's finish 2026 strong and enter the new year with renewed hope.\nYou belong here. Bring the entire family!\nSUNDAY, DECEMBER 27 • 10 AM\nCOWBOY CHURCH — HAM LAKE, MN\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "image": "/assets/uploads/image-unstoppable-church.jpg"
     },
     {
       "featured": true,
@@ -57,13 +57,13 @@
       "recurring": "Weekly",
       "location": "Prayer Room",
       "time": "6:30 p.m.",
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "image": "/assets/uploads/18eef847-dc88-4bd2-aa78-7b424c36893e.png"
     },
     {
       "featured": true,
       "title": "Youth Night ",
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "time": "6:30 p.m.",
       "location": "The Cowboy Church Youth Room",
       "recurring": "Weekly",
@@ -73,7 +73,7 @@
     {
       "featured": true,
       "title": "Roundup Recovery ",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "time": "4 p.m. ",
       "location": "The Cowboy Church - Multipurpose Room",
       "recurring": "Weekly",
@@ -110,7 +110,7 @@
     },
     {
       "title": "The Gathering – Wednesday Night Bible Study ",
-      "date": "2026-12-16",
+      "date": "2027-01-06",
       "time": "6:30 PM",
       "location": "Cowboy Church",
       "description": "Open to all ages as we dig deep into the Bible and talk about how it applies to real life. Coffee, treats, fellowship, and childcare for Kindergarten through 5th Grade.",
@@ -119,7 +119,7 @@
       "image": "/assets/uploads/screenshot-2026-09-02-120219.jpg"
     },
     {
-      "title": "Hungry Cowboy Meal (No meal in Dec. Next meal Jan. 17th)",
+      "title": "Hungry Cowboy Meal ",
       "date": "2027-01-17",
       "time": "After 10:00 AM service",
       "location": "Cowboy Church",
