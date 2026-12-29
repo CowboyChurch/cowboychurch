@@ -11,19 +11,10 @@
       "description": "Join us at 9 a.m. for coffee, treats and chatting!\nThen study His Word together from 9:30-10:30 a.m.\nCurrently studying the Book of Acts, Led by Nonie Tanner.\nInvite a friend!"
     },
     {
-      "featured": true,
-      "title": "Christmas Eve Candle Light Service at The Cowboy Church",
-      "date": "2026-12-24",
-      "time": "5 p.m.",
-      "location": "The Cowboy Church 17525 Highway 65 NE., Ham Lake, MN  55304",
-      "description": "NOT JUST A SILENT NIGHT\nChristmas Eve Candlelight Service\nDuring the busyness of the Christmas season, take time to celebrate the greatest gift the world has ever received. Join us at Cowboy Church this Christmas Eve for a memorable evening featuring remarkable stories, beloved Christmas carols, a beautiful candlelight experience and an inspiring message of hope. Whether you're exploring faith, looking for encouragement or simply wanting to share a meaningful Christmas experience with your family, we'd love to celebrate with you!\nYou belong here. Bring your family and friends!\nThursday, December 24, at 5 PM\nCowboy Church — Hwy 65 & Crosstown Blvd., Ham Lake\n",
-      "image": "/assets/uploads/image-christmas-eve.jpg"
-    },
-    {
       "recurring_details": "Every Tuesday Evening at 5:00 p.m.",
       "time": "5:00 p.m.",
       "featured": true,
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "location": "The Cowboy Church",
       "title": "GriefShare - Grief Support Group",
       "image": "/assets/uploads/gs-logo-web.webp",
@@ -43,12 +34,12 @@
     },
     {
       "featured": true,
-      "title": "Sunday Message: Unstoppable Church",
-      "date": "2026-12-27",
+      "title": "Sunday Message: Mirrors and Mirages: What Do You See?",
+      "date": "2027-01-03",
       "time": "10 am",
       "location": "The Cowboy Church",
-      "description": "UNSTOPPABLE CHURCH\nAn incredible endurance athlete, a car with some embarrassing problems, a chaotic race finish, and an extraordinary glimpse into heaven. How could these possibly be connected? Join Pastor Rick for an inspiring message exploring one of Jesus' greatest promises. Let's finish 2026 strong and enter the new year with renewed hope.\nYou belong here. Bring the entire family!\nSUNDAY, DECEMBER 27 • 10 AM\nCOWBOY CHURCH — HAM LAKE, MN\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
-      "image": "/assets/uploads/image-unstoppable-church.jpg"
+      "description": "What do you see when you look in the mirror? Do you see yourself through the world's eyes or through God's eyes? Join guest speaker Pastor Terry Warnke as we explore the difference between what we think we see and what God wants us to see. Through 2 Corinthians 3:18, we'll discover how God transforms us to reflect His image. Come ready for an encouraging and thought-provoking message! Bring the entire family. You belong here!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "image": "/assets/uploads/573f3b82-47e0-462c-a4cc-39e0bd6e1865.png"
     },
     {
       "featured": true,
@@ -57,13 +48,13 @@
       "recurring": "Weekly",
       "location": "Prayer Room",
       "time": "6:30 p.m.",
-      "date": "2026-12-23",
+      "date": "2027-01-06",
       "image": "/assets/uploads/18eef847-dc88-4bd2-aa78-7b424c36893e.png"
     },
     {
       "featured": true,
       "title": "Youth Night ",
-      "date": "2026-12-23",
+      "date": "2027-01-06",
       "time": "6:30 p.m.",
       "location": "The Cowboy Church Youth Room",
       "recurring": "Weekly",
@@ -73,7 +64,7 @@
     {
       "featured": true,
       "title": "Roundup Recovery ",
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "time": "4 p.m. ",
       "location": "The Cowboy Church - Multipurpose Room",
       "recurring": "Weekly",
